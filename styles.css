@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  background-color: #f5f8f6;
+  color: #1d3229;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.lab-header {
+  padding: 4rem 1.5rem;
+  text-align: center;
+  background-color: #174b39;
+  color: #f4faf6;
+}
+
+.lab-header h1 {
+  color: #b0d8bd;
+}
+
+.university,
+.lab-description {
+  color: #dcf3e6;
+}
+
+.lab-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.lab-nav a {
+  display: inline-block;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid #32965d;
+  background-color: #f4faf6;
+  color: #17382a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.lab-nav a:hover {
+  background-color: #d7efe1;
+}
+
+.lab-nav a:focus {
+  outline: 3px solid #b5f0cb;
+  outline-offset: 3px;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+}
+
+section {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #d5e3db;
+}
+
+h2 {
+  color: #1c4f3c;
+  line-height: 1.25;
+}
+
+li {
+  margin-bottom: 0.75rem;
+}
+
+li ul {
+  margin-top: 0.5rem;
+}
+
+.mission-highlight {
+  color: green;
+  text-decoration: underline;
+}
+
+.research-photo {
+  max-width: 360px;
+  margin: 1rem 0 1.25rem;
+}
+
+.lab-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  color: #3d6455;
+  font-size: 0.95rem;
+}
